@@ -8,8 +8,6 @@ The backend provides secure API endpoints for both job seekers and recruiters, e
 
 **Backend Repository:** https://github.com/Rohit-196/CareerConnect-Backend
 
-**Backend API:** [Add your deployed Render URL]
-
 ## 🚀 Features
 
 ### 🔐 Authentication & Authorization
